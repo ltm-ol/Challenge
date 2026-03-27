@@ -4,7 +4,7 @@ This application is built based on JDK 24, and not using any external library.
 There are 3 version (3 main function in 3 files):
 * Fast version: Fastest, pull all file content to ram, multithread
 * Easy coding version: Most readable code, multithread, use ram less efficient than 2 others
-* Save resource version: One thread, use the least resource 
+* Save resource version: One thread, use the least of resources 
 
 # Testing
 
@@ -19,14 +19,7 @@ Process time is less when Linux cached file to RAM
 ### Fast version:
 
 ```
-java
--classpath
-/home/work/IdeaProjects/Challenge/target/classes
-com.challenge.FastVersion
---input
-ad_data.csv
---output
-output
+java -classpath target/classes com.challenge.FastVersion --input ad_data.csv --output output
 ```
 
 * Process time: ~ 500ms - 1000ms
@@ -35,14 +28,7 @@ output
 ### Save resources version:
 
 ```
-java
--classpath
-/home/work/IdeaProjects/Challenge/target/classes
-com.challenge.SaveResourceVersion
---input
-ad_data.csv
---output
-output
+java -classpath target/classes com.challenge.SaveResourceVersion --input ad_data.csv --output output
 ```
 
 * Process time: ~ 1950ms - 2150ms
@@ -51,14 +37,7 @@ output
 ## Easy coding version:
 
 ```
-java
--classpath
-/home/work/IdeaProjects/Challenge/target/classes
-com.challenge.EasyCodeVersion
---input
-ad_data.csv
---output
-output
+java -classpath target/classes com.challenge.EasyCodeVersion --input ad_data.csv --output output
 ```
 
 * Process time: ~ 1600ms - 1800ms
